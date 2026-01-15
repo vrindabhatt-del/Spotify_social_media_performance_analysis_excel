@@ -1,0 +1,2 @@
+# Spotify_social_media_performance_analysis_excel
+Social Media Analytics for Spotify (Excel) A data analysis project designed to measure campaign performance across Instagram, YouTube, Facebook and X. Include data cleaning, engagement calculations, platform comparison, hashtag analysis, &amp; actionable marketing recommendation, built entire in Excel using pivot table, formula, &amp; visual dashboards.
